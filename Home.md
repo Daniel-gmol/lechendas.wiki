@@ -6,3 +6,4 @@ Los CVs de nuestros miembros son los siguientes:
 
 [Marco Lucio's CV](https://docs.google.com/document/d/194IuyoFZg8Ie20jVUU3igF9Zs3YA_3gvVqsIJ6AvpWc/edit?usp=sharing)
 [Kaled Enríquez's CV](https://docs.google.com/document/d/1suzEb9gswzVfejQopkQmKwkGysngWGZfBMdxwScil3o/edit?usp=sharing)
+[Daniel Molinas's CV](https://drive.google.com/file/d/1KVQ5G-V2HjRTOjx0UwnMNt_bJMw2x2ed/view?usp=sharing)
