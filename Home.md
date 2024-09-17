@@ -1,10 +1,10 @@
-**Welcome to the lechendas wiki!**
+# **Welcome to the lechendas wiki!**
 
-¿Qué somos?
+## ¿Qué somos?
 
 Somos una consultoría de software que se dedica a crear soluciones digitales para empresas.
 
-Servicios:
+## Servicios:
 
 Ofrecemos la creación de aplicaciones móviles robustas, las cuales contienen alta seguridad, excelente manejo de redes y gran experiencia de usuario.
 
@@ -14,7 +14,7 @@ Ofrecemos la creación de aplicaciones móviles robustas, las cuales contienen a
 
 **Segundo responsable:** Kaled Enríquez
 
-Los CVs de nuestros miembros son los siguientes:
+## Los CVs de nuestros miembros son los siguientes:
 
 [Marco Lucio's CV](https://docs.google.com/document/d/194IuyoFZg8Ie20jVUU3igF9Zs3YA_3gvVqsIJ6AvpWc/edit?usp=sharing)
 [Kaled Enríquez's CV](https://docs.google.com/document/d/1suzEb9gswzVfejQopkQmKwkGysngWGZfBMdxwScil3o/edit?usp=sharing)
