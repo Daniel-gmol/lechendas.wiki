@@ -1,7 +1,7 @@
 Welcome to the lechendas wiki!
 
-*Líder:* Daniel Molina
-*Segundo responsable:* Kaled Enríquez
+**Líder:** Daniel Molina
+**Segundo responsable:** Kaled Enríquez
 
 Los CVs de nuestros miembros son los siguientes:
 
