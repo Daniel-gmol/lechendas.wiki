@@ -1,5 +1,14 @@
 **Welcome to the lechendas wiki!**
 
+¿Qué somos?
+
+Somos una consultoría de software que se dedica a crear soluciones digitales para empresas.
+
+Servicios:
+
+Ofrecemos la creación de aplicaciones móviles robustas, las cuales contienen alta seguridad, excelente manejo de redes y gran experiencia de usuario.
+
+
 **Líder:** Daniel Molina
 
 
