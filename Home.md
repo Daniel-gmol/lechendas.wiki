@@ -1,4 +1,4 @@
-Welcome to the lechendas wiki!
+**Welcome to the lechendas wiki!**
 
 **Líder:** Daniel Molina
 
