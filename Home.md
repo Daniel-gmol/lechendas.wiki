@@ -8,3 +8,4 @@ Los CVs de nuestros miembros son los siguientes:
 [Kaled Enríquez's CV](https://docs.google.com/document/d/1suzEb9gswzVfejQopkQmKwkGysngWGZfBMdxwScil3o/edit?usp=sharing)
 [Daniel Molinas's CV](https://drive.google.com/file/d/1KVQ5G-V2HjRTOjx0UwnMNt_bJMw2x2ed/view?usp=sharing)
 [Andrés Quintanar's CV](https://docs.google.com/document/d/16k1P2EAJqY2oRlFaCglaEq1pg7XtzXvHxK3Ii7vhs00/edit?usp=sharing)
+[Isaac Enríquez's CV](https://docs.google.com/document/d/1ZjeDwxRqEZbvTXvKQ5WO_oBz3r60FeaMGd0dZOFNGMg/edit?usp=sharing)
